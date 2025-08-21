@@ -1,0 +1,62 @@
+.comments {
+  background: #fffefc;
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+
+  &-wrapper {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  &-card {
+    background: #fafafa;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 20px;
+    position: relative;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .comments-body {
+      margin-bottom: 15px;
+
+      .comment__text {
+        font-size: 16px;
+        font-weight: 500;
+        color: #222;
+        margin-bottom: 8px;
+      }
+
+      .comment__likes {
+        font-size: 14px;
+        color: #e63946;
+      }
+    }
+
+    .comment-full_name {
+      font-size: 14px;
+      font-weight: 600;
+      color: #555;
+      text-align: right;
+    }
+  }
+
+  @media (max-width: 990px) {
+    &-wrapper {
+      grid-template-columns: 1fr;
+    }
+    &-card {
+      width: 90%;
+      margin: 0 auto;
+    }
+  }
+}

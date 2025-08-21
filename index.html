@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake API Website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/main.min.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="navbar-flex">
+            <h1 class="navbar__logo"><a href="./index.html#">VORLUN</a></h1>
+            <i class="fa-solid fa-bars"></i>
+
+            <ul class="navbar-options">
+              <li class="navbar-list">
+                <a href="./pages/products.html">Products</a>
+              </li>
+              <li class="navbar-list">
+                <a href="./pages/users.html">Users</a>
+              </li>
+              <li class="navbar-list">
+                <a href="./pages/comments.html">Comments</a>
+              </li>
+              <li class="navbar-list">
+                <a href="./pages/posts.html">Posts</a>
+              </li>
+              <li class="navbar-list">
+                <a href="./pages/recipes.html">Recipes</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="navbar-option">
+        <ul class="navbar-options">
+          <li class="navbar-list">
+            <a href="./pages/products.html">Products</a>
+          </li>
+          <li class="navbar-list"><a href="./pages/users.html">Users</a></li>
+          <li class="navbar-list">
+            <a href="./pages/comments.html">Comments</a>
+          </li>
+          <li class="navbar-list"><a href="./pages/posts.html">Posts</a></li>
+          <li class="navbar-list">
+            <a href="./pages/recipes.html">Recipes</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2 class="hero__title">Welcome to Fake Api Fetch Website</h2>
+      </section>
+
+      <section class="product">
+        <div class="container">
+          <h2 class="section-title">Latest Products</h2>
+          <div class="product-wrapper">
+            <div class="product-card">
+              <img
+                src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+                alt="Mascara"
+              />
+              <div class="product-body">
+                <h5 class="product__title">Essence Mascara Lash Princess</h5>
+                <p class="product__desc">
+                  Popular mascara with volumizing effect.
+                </p>
+              </div>
+              <div class="product-foot">
+                <p>Rating: 2.56</p>
+                <p>$9.99</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <img
+                src="https://cdn.dummyjson.com/product-images/furniture/wooden-chair/thumbnail.webp"
+                alt="Wooden Chair"
+              />
+              <div class="product-body">
+                <h5 class="product__title">Wooden Chair</h5>
+                <p class="product__desc">
+                  Classic wooden chair perfect for dining.
+                </p>
+              </div>
+              <div class="product-foot">
+                <p>Rating: 4.12</p>
+                <p>$49.99</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <img
+                src="https://cdn.dummyjson.com/product-images/groceries/organic-avocados/thumbnail.webp"
+                alt="Avocados"
+              />
+              <div class="product-body">
+                <h5 class="product__title">Organic Avocados</h5>
+                <p class="product__desc">
+                  Fresh organic avocados, healthy & tasty.
+                </p>
+              </div>
+              <div class="product-foot">
+                <p>Rating: 4.9</p>
+                <p>$3.50</p>
+              </div>
+            </div>
+          </div>
+          <div class="product-footer">
+            <a href="./pages/products.html" class="btn">View All Products</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="user">
+        <div class="container">
+          <h2 class="section-title">Latest Users</h2>
+          <div class="user-wrapper">
+            <div class="user-card">
+              <img src="https://dummyjson.com/icon/emilys/128" alt="Emily" />
+              <div class="user-body">
+                <h5 class="user__name">Emily Johnson</h5>
+                <p>Age: 28</p>
+                <p>Gender: Female</p>
+                <p>✉ emily.johnson@x.dummyjson.com</p>
+                <p>📞 +81 965-431-3024</p>
+              </div>
+            </div>
+            <div class="user-card">
+              <img src="https://dummyjson.com/icon/johnd/128" alt="John" />
+              <div class="user-body">
+                <h5 class="user__name">John Doe</h5>
+                <p>Age: 32</p>
+                <p>Gender: Male</p>
+                <p>✉ john.doe@x.dummyjson.com</p>
+                <p>📞 +1 999-222-333</p>
+              </div>
+            </div>
+            <div class="user-card">
+              <img src="https://dummyjson.com/icon/sophial/128" alt="Sophia" />
+              <div class="user-body">
+                <h5 class="user__name">Sophia Lee</h5>
+                <p>Age: 25</p>
+                <p>Gender: Female</p>
+                <p>✉ sophia.lee@x.dummyjson.com</p>
+                <p>📞 +44 777-888-999</p>
+              </div>
+            </div>
+          </div>
+          <div class="product-footer">
+            <a href="./pages/users.html" class="btn">View All Users</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="comments">
+        <div class="container">
+          <h2 class="section-title">Latest Comments</h2>
+          <div class="comments-wrapper">
+            <div class="comments-card">
+              <div class="comments-body">
+                <h5 class="comment__text">This is some awesome thinking!</h5>
+                <p class="comment__likes">❤ 12 Likes</p>
+              </div>
+              <div class="comment-full_name">Emma Wilson</div>
+            </div>
+            <div class="comments-card">
+              <div class="comments-body">
+                <h5 class="comment__text">Wow, really impressive work.</h5>
+                <p class="comment__likes">❤ 8 Likes</p>
+              </div>
+              <div class="comment-full_name">Liam Brown</div>
+            </div>
+            <div class="comments-card">
+              <div class="comments-body">
+                <h5 class="comment__text">I totally agree with this post!</h5>
+                <p class="comment__likes">❤ 5 Likes</p>
+              </div>
+              <div class="comment-full_name">Olivia Green</div>
+            </div>
+          </div>
+          <div class="product-footer">
+            <a href="./pages/comments.html" class="btn">View All Comments</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="posts">
+        <div class="container">
+          <h2 class="section-title">Latest Posts</h2>
+          <div class="posts-wrapper">
+            <div class="post-card">
+              <h5 class="post__title">The Future of AI</h5>
+              <p class="post__body">
+                Exploring how artificial intelligence is shaping the world.
+              </p>
+              <span class="post__author">By Alex</span>
+            </div>
+            <div class="post-card">
+              <h5 class="post__title">Healthy Lifestyle Tips</h5>
+              <p class="post__body">
+                Simple habits for a healthier and happier life.
+              </p>
+              <span class="post__author">By Sarah</span>
+            </div>
+            <div class="post-card">
+              <h5 class="post__title">Travel Guide to Japan</h5>
+              <p class="post__body">
+                Best places to visit and experience in Japan.
+              </p>
+              <span class="post__author">By Kenji</span>
+            </div>
+          </div>
+          <div class="product-footer">
+            <a href="./pages/posts.html" class="btn">View All Posts</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="recipes">
+        <div class="container">
+          <h2 class="section-title">Latest Recipes</h2>
+          <div class="recipes-wrapper">
+            <div class="recipe-card">
+              <h5 class="recipe__title">Spaghetti Carbonara</h5>
+              <p class="recipe__desc">
+                Creamy Italian pasta with eggs, cheese, and bacon.
+              </p>
+            </div>
+            <div class="recipe-card">
+              <h5 class="recipe__title">Chicken Biryani</h5>
+              <p class="recipe__desc">
+                Fragrant rice with spiced chicken and herbs.
+              </p>
+            </div>
+            <div class="recipe-card">
+              <h5 class="recipe__title">Avocado Toast</h5>
+              <p class="recipe__desc">
+                Healthy toast with smashed avocado & toppings.
+              </p>
+            </div>
+          </div>
+          <div class="product-footer">
+            <a href="./pages/recipes.html" class="btn">View All Recipes</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Powered By: VORLUN | 2025</p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
