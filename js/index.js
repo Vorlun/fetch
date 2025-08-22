@@ -36,16 +36,16 @@ document.addEventListener("DOMContentLoaded", () => {
       const productCard = document.createElement("div");
       productCard.className = "product-card";
       productCard.innerHTML = `
-        <img src="${item.thumbnail}" alt="${item.title}" />
-        <div class="product-body">
-          <h5 class="product__title">${item.title}</h5>
-          <p class="product__desc">${item.description}</p>
-        </div>
-        <div class="product-foot">
-          <p>Rating: ${item.rating}</p>
-          <p>$${item.price}</p>
-        </div>
-      `;
+          <img src="${item.thumbnail}" alt="${item.title}" />
+          <div class="product-body">
+            <h5 class="product__title">${item.title}</h5>
+            <p class="product__desc">${item.description}</p>
+          </div>
+          <div class="product-foot">
+            <p>⭐ ${item.rating}</p>
+            <p>$${item.price}</p>
+          </div>
+        `;
       productWrapper.appendChild(productCard);
     });
   });
